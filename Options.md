@@ -103,8 +103,7 @@ Invokes a `UnityAction<float>()` when it's value has changed.
 ![Key Bind Preview Image]()
 
 A key bind option on the mod user end lets a user change a keybind to a specific key, on the developers end this provides a keycode.  
-**This does not fire off an event when the specific key is pressed! This only fires an event when the keycode has changed!  
-It is up to the mod developer to handle detecting the button press, this only provides the keycode they should check against.**  
+**This does not fire off an event when the specific key is pressed! This only fires an event when the keycode has changed! It is up to the mod developer to handle detecting the button press, this only provides the keycode they should check against.**  
 
 A key bind option invokes a `UnityAction<KeyCode>()` when the keycode has changed.
 
